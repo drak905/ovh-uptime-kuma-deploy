@@ -14,7 +14,7 @@ Uptime Kuma runs in Docker next to a Tailscale sidecar container. The sidecar jo
 | `scripts/kuma_push.sh`, `uptime-kuma-push.cron` | Host checks that feed Kuma push monitors, every minute |
 | `tests/` | Six pytest tiers (below) |
 
-Versions are pinned: `louislam/uptime-kuma:2.5.12-slim` and `tailscale/tailscale:v1.104.7`.
+Versions are pinned: `louislam/uptime-kuma:2.5.13-slim` and `tailscale/tailscale:v1.104.7`.
 
 ## Setup
 
